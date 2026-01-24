@@ -1,3 +1,0 @@
-<meta http-equiv="Refresh" content="0; url='/Welcome!'" />
-
-Redirecting you to the main page...
