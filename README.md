@@ -7,7 +7,7 @@ To work with the wiki, you'll need to install [Obsidian](https://obsidian.md/), 
 
 This image shows the button to click when you open obsidian for the first time to select the folder and open the wiki. The relevant selection is boxed in red.
 
-![obsidian-vault-image](images/readme/obsidian_opening_instructions.png)
+![obsidian-vault-image](Images/readme/obsidian_opening_instructions.png)
 
 You can download the full wiki in two ways on Github. 
 1. **Zip download:** This is the simple but less useful method. You can get a static download of the full wiki, unzip it, and open that folder with your copy of obsidian. I'd personally recommend against using the wiki this way (easier at first, way harder in the long run).
