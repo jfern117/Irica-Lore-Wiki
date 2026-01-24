@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Locations/Verdegard.md",
+                "file": "Index.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Verdegard"
+              "title": "Index"
             }
           }
         ],
@@ -239,11 +239,12 @@
       "meld-encrypt:Encrypt/Decrypt In-place": false
     }
   },
-  "active": "da0375fdf8612550",
+  "active": "267b6dee0a71c53f",
   "lastOpenFiles": [
+    "Locations/Verdegard.md",
     "Locations/Ostana.md",
     "Locations/Places of Note.md",
-    "Welcome.md",
+    "Index.md",
     "Locations/The Forest of Kings.md",
     "README.md",
     "Locations/Menopolis.md",
@@ -272,7 +273,6 @@
     "Locations/Trader's Quay.md",
     "Locations/Nobria.md",
     "NPCs/Wilbur Thorensson.md",
-    "Locations/Verdegard.md",
     "Templates/Landmark.md",
     "Templates/City.md",
     "Documents",
