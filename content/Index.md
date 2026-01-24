@@ -1,8 +1,3 @@
----
-title: Welcome
----
-Redirecting you to the main page…
+<meta http-equiv="Refresh" content="0; url='/Welcome!'" />
 
-<script>
-  window.location.href = "Welcome!";
-</script>
+Redirecting you to the main page...
